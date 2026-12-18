@@ -1,0 +1,15 @@
+{
+  "name": "fliclabs-agent-skills",
+  "owner": {
+    "name": "FlicLabs",
+    "email": "support@geminilaunch.com"
+  },
+  "plugins": [
+    {
+      "name": "geminilaunch",
+      "source": "./",
+      "version": "1.1.0",
+      "description": "Publish HTML, React (JSX), and static ZIP websites to live HTTPS URLs via MCP. Free tier includes 3 live sites, 20 publishes/day, and free SSL."
+    }
+  ]
+}

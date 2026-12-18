@@ -1,0 +1,13 @@
+{
+  "name": "geminilaunch",
+  "displayName": "GeminiLaunch",
+  "version": "1.1.0",
+  "description": "Publish HTML, React (JSX), and static ZIP websites to live HTTPS URLs via MCP. Free tier: 3 live sites, 20 publishes/day, free SSL.",
+  "author": {
+    "name": "GeminiLaunch",
+    "email": "support@geminilaunch.com"
+  },
+  "logo": "integrations/chatgpt/geminilaunch/assets/logo.png",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

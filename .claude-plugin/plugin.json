@@ -1,0 +1,16 @@
+{
+  "name": "geminilaunch",
+  "version": "1.1.0",
+  "description": "Publish HTML, React (JSX), and static ZIP websites to live HTTPS URLs via MCP. Free tier includes 3 live sites, 20 publishes/day, and free SSL.",
+  "author": {
+    "name": "GeminiLaunch",
+    "email": "support@geminilaunch.com",
+    "url": "https://www.geminilaunch.com"
+  },
+  "homepage": "https://www.geminilaunch.com/mcp",
+  "repository": "https://github.com/FlicLabs/agent-skills",
+  "privacyPolicyUrl": "https://www.geminilaunch.com/privacy",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

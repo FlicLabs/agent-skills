@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "geminilaunch": {
+      "type": "http",
+      "url": "https://www.geminilaunch.com/api/mcp"
+    }
+  }
+}

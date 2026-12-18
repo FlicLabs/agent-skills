@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "geminilaunch",
+  "version": "1.1.0",
+  "description": "Publish HTML, React (JSX), and static ZIP websites to live HTTPS URLs from Claude, ChatGPT, Codex, Gemini CLI, Cursor, and VS Code. Free plan: 3 live sites, 20 MCP publishes/day, free SSL.",
+  "author": {
+    "name": "GeminiLaunch",
+    "url": "https://www.geminilaunch.com"
+  },
+  "homepage": "https://www.geminilaunch.com/mcp",
+  "repository": "https://github.com/FlicLabs/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "website-hosting",
+    "html",
+    "react",
+    "static-sites",
+    "free-hosting",
+    "geminilaunch"
+  ]
+}
